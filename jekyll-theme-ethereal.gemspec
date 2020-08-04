@@ -3,7 +3,7 @@
 
 Gem::Specification.new do |spec|
   spec.name          = "jekyll-theme-ethereal"
-  spec.version       = "0.5.5"
+  spec.version       = "0.5.6"
   spec.authors       = ["apehex"]
   spec.email         = ["17317183+apehex@users.noreply.github.com"]
 
